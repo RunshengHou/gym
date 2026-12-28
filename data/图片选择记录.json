@@ -1,0 +1,373 @@
+{
+  "updated": "2026-12-28",
+  "items": [
+    {
+      "equipment": "EQ-001",
+      "image": "images/EQ-001.jpg",
+      "sourceType": "new",
+      "sourceFile": "6f38d922e0fb37db83af58679f6b0965.jpg",
+      "crop": null,
+      "note": "坐式腹肌 / 背部伸展机；无人物遮挡",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-002",
+      "image": "images/EQ-002.jpg",
+      "sourceType": "new",
+      "sourceFile": "0a9abd98dab7367813f9a521543b1854.jpg",
+      "crop": null,
+      "note": "LEG EXTENSION 铭牌清晰",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-003",
+      "image": "images/EQ-003.jpg",
+      "sourceType": "new",
+      "sourceFile": "fbd344f3c2cc14f7864330fc5f4acae8.jpg",
+      "crop": null,
+      "note": "哈克深蹲机",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-004",
+      "image": "images/EQ-004.jpg",
+      "sourceType": "new",
+      "sourceFile": "b67858c8490b36c35219e703c7a4ea23.jpg",
+      "crop": null,
+      "note": "LEG PRESS 铭牌清晰",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-005",
+      "image": "images/EQ-005.jpg",
+      "sourceType": "new",
+      "sourceFile": "29c17b8e334ef08dc4927e69aeb4ce4b.jpg",
+      "crop": null,
+      "note": "蝴蝶机 / 反向飞鸟",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-006",
+      "image": "images/EQ-006.jpg",
+      "sourceType": "new",
+      "sourceFile": "f09f56513781f8a7cb44110ff72b9c66.jpg",
+      "crop": null,
+      "note": "屏幕标注 INCLINE CHEST PRESS",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-007",
+      "image": "images/EQ-007.jpg",
+      "sourceType": "new",
+      "sourceFile": "79c42a1583bf16a4745e8d1437f8e93a.jpg",
+      "crop": null,
+      "note": "俯卧腿弯举机",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-008",
+      "image": "images/EQ-008.jpg",
+      "sourceType": "new",
+      "sourceFile": "d4f54ea7d48cc59b4ef6551a4e4f545c.jpg",
+      "crop": null,
+      "note": "TRICEPS EXTENSION 铭牌清晰",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-009",
+      "image": "images/EQ-009.jpg",
+      "sourceType": "new",
+      "sourceFile": "7696205823f487973b0b6148778d58ab.jpg",
+      "crop": null,
+      "note": "站姿胸托 / 脚踏平台结构；动作仍缺铭牌",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-010",
+      "image": "images/EQ-010.jpg",
+      "sourceType": "new",
+      "sourceFile": "78538f984509b718225b968afd3e21bb.jpg",
+      "crop": null,
+      "note": "挂片式臀推机",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-011",
+      "image": "images/EQ-011.jpg",
+      "sourceType": "new",
+      "sourceFile": "8916c377629bafeb0b1c4a0da26d9a0d.jpg",
+      "crop": null,
+      "note": "大腿外侧 / 内侧肌训练器",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-012",
+      "image": "images/EQ-012.jpg",
+      "sourceType": "new",
+      "sourceFile": "30c95fa04f15d07d8f45f282e232c812.jpg",
+      "crop": null,
+      "note": "三合一推胸 / 上斜 / 肩推",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-013",
+      "image": "images/EQ-013.jpg",
+      "sourceType": "new",
+      "sourceFile": "dadc0990ef27863178dd78d4459e440e.jpg",
+      "crop": null,
+      "note": "坐姿推胸训练屏可见",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-014",
+      "image": "images/EQ-014.jpg",
+      "sourceType": "new",
+      "sourceFile": "34cab0d76f53aca3af172c8854d65103.jpg",
+      "crop": null,
+      "note": "45° 斜板腿举机",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-015",
+      "image": "images/EQ-015.jpg",
+      "sourceType": "new",
+      "sourceFile": "f09ac948824ecda8e8973a2cf683f98e.jpg",
+      "crop": null,
+      "note": "二头肌弯举 / 三头肌伸展机",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-016",
+      "image": "images/EQ-016.jpg",
+      "sourceType": "new",
+      "sourceFile": "c14e18a412bebf1054778ac7ebbe3b7d.jpg",
+      "crop": null,
+      "note": "ASSIST DIP / ASSIST CHIN 铭牌清晰",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-017",
+      "image": "images/EQ-017.jpg",
+      "sourceType": "old",
+      "sourceFile": "pic19.jpg",
+      "crop": [
+        0.38,
+        0.02,
+        1.0,
+        0.8
+      ],
+      "note": "旧图裁切，保留无人使用的楼梯机",
+      "size": [
+        794,
+        1331
+      ]
+    },
+    {
+      "equipment": "EQ-018",
+      "image": "images/EQ-018.jpg",
+      "sourceType": "new",
+      "sourceFile": "e38f126671844cab94dddeb3e6de2082.jpg",
+      "crop": null,
+      "note": "坐式腿弯举 / 腿部伸展双功能铭牌可见",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-019",
+      "image": "images/EQ-019.jpg",
+      "sourceType": "new",
+      "sourceFile": "9f79eb183442913f6124eff798d393f6.jpg",
+      "crop": null,
+      "note": "摆臂式深蹲机",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-020",
+      "image": "images/EQ-020.jpg",
+      "sourceType": "new",
+      "sourceFile": "51b7fc551a217d09163e9cb0f65f40e2.jpg",
+      "crop": null,
+      "note": "SEATED ROW 铭牌清晰",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-021",
+      "image": "images/EQ-021.jpg",
+      "sourceType": "new",
+      "sourceFile": "745ae829e5ffb0787d0710b15e0829b2.jpg",
+      "crop": null,
+      "note": "高位下拉 / 低位划船",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-022",
+      "image": "images/EQ-022.jpg",
+      "sourceType": "old",
+      "sourceFile": "pic29.jpg",
+      "crop": [
+        0.15,
+        0.08,
+        0.92,
+        0.88
+      ],
+      "note": "旧图裁切，保留 CHEST PRESS 主图",
+      "size": [
+        985,
+        1366
+      ]
+    },
+    {
+      "equipment": "EQ-023",
+      "image": "images/EQ-023.jpg",
+      "sourceType": "new",
+      "sourceFile": "3f1c1a775599e212e8208956149976f6.jpg",
+      "crop": null,
+      "note": "TORSO ROTATION 铭牌清晰",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-024",
+      "image": "images/EQ-024.jpg",
+      "sourceType": "new",
+      "sourceFile": "b800425b4002bc12cf5148797457db1d.jpg",
+      "crop": null,
+      "note": "屏幕标注 LOW ROW",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-025",
+      "image": "images/EQ-025.jpg",
+      "sourceType": "old",
+      "sourceFile": "pic32.jpg",
+      "crop": null,
+      "note": "旧图保留：椭圆机",
+      "size": [
+        1280,
+        1707
+      ]
+    },
+    {
+      "equipment": "EQ-026",
+      "image": "images/EQ-026.jpg",
+      "sourceType": "new",
+      "sourceFile": "27e93cd36a4fe6982a436fadbcebdd77.jpg",
+      "crop": [
+        0.0,
+        0.15,
+        0.55,
+        0.6
+      ],
+      "note": "新图裁切：跑步机区域",
+      "size": [
+        1833,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-027",
+      "image": "images/EQ-027.jpg",
+      "sourceType": "new",
+      "sourceFile": "2f26c85e70e5c082a1d8958f917a6ffe.jpg",
+      "crop": null,
+      "note": "力量架 / 深蹲架",
+      "size": [
+        1500,
+        2000
+      ]
+    },
+    {
+      "equipment": "EQ-028",
+      "image": "images/EQ-028.jpg",
+      "sourceType": "new",
+      "sourceFile": "0678f4131a527ef600afa931e0eafaa3.jpg",
+      "crop": [
+        0.28,
+        0.15,
+        0.63,
+        0.34
+      ],
+      "note": "新图裁切：哑铃架与训练凳",
+      "size": [
+        1499,
+        1086
+      ]
+    },
+    {
+      "equipment": "EQ-029",
+      "image": "images/EQ-029.jpg",
+      "sourceType": "new",
+      "sourceFile": "2d32caede1fb20e467b53566e8c808bc.jpg",
+      "crop": null,
+      "note": "史密斯机",
+      "size": [
+        1500,
+        2000
+      ]
+    }
+  ]
+}

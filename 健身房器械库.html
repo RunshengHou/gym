@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15252b">
+<title>我的健身房 · 训练、器械与体重</title>
+<meta name="description" content="个人健身房：8周增肌减脂训练计划、29类器械实拍主图和体重曲线；移动端优先，支持本地记录。">
+<style>:root{--ink:#14232a;--muted:#65737b;--line:#e5e9eb;--bg:#f5f7f7;--green:#c7f36a;--dark:#15252b;--accent:#426a22;--white:#fff;--amber:#9a6019;--soft:#edf3e6;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);font-synthesis:none;line-height:1.5}
+*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button,select{cursor:pointer}button{color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #6b9e39;outline-offset:3px}button[hidden],div[hidden],p[hidden]{display:none!important}button{border:0}button:disabled{opacity:.45;cursor:default}.topbar{height:68px;display:flex;justify-content:space-between;align-items:center;background:#fff;border-bottom:1px solid var(--line);padding:0 max(24px,calc((100vw - 1450px)/2));position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:12px}.brand strong{font-size:18px;letter-spacing:.025em;display:block;line-height:1.25}.brand small{font-size:12px;letter-spacing:.1em;color:var(--muted);display:block;margin-top:3px}.brand-mark{display:grid;grid-template-columns:repeat(4,4px);gap:2px;align-items:center;justify-content:center;background:var(--dark);border-radius:10px;width:42px;height:42px}.brand-mark span{display:block;height:18px;border-radius:2px;background:var(--green)}.brand-mark span:nth-child(2),.brand-mark span:nth-child(3){height:7px}.header-tools{position:relative}.header-btn{display:flex;align-items:center;gap:17px;background:var(--dark);color:white;padding:10px 15px;border-radius:9px;font-weight:650;font-size:14px}.header-btn span{color:var(--green);font-size:17px}.export-menu{position:absolute;right:0;top:52px;width:218px;box-shadow:0 9px 24px #14232a25;background:#fff;border:1px solid var(--line);border-radius:12px;padding:7px;z-index:20}.export-menu button{display:block;width:100%;text-align:left;background:transparent;padding:10px;border-radius:6px;font-size:14px}.export-menu button:hover{background:var(--soft)}
+main{max-width:1500px;margin:0 auto;padding:24px}.hero{position:relative;display:flex;align-items:center;justify-content:space-between;gap:40px;background:#15252b;color:#fff;border-radius:18px;min-height:240px;padding:38px 40px;overflow:hidden;background-image:radial-gradient(ellipse at 96% 0%,#34533a 0%,transparent 45%)}.hero:after{content:"";position:absolute;top:-190px;right:-160px;width:500px;height:500px;border:1px solid #c7f36a20;border-radius:50%;box-shadow:0 0 0 48px #c7f36a08,0 0 0 96px #c7f36a05;pointer-events:none}.hero-copy,.hero-stats{position:relative;z-index:1}.eyebrow{font-size:13px;color:var(--green);font-weight:650;letter-spacing:.08em;display:flex;gap:8px;align-items:center}.eyebrow span{width:7px;height:7px;border-radius:100%;background:var(--green)}h1{font-size:clamp(29px,3.05vw,44px);line-height:1.23;margin:13px 0 14px;letter-spacing:-.045em;font-weight:800}.hero-copy p{color:#d6e2df;font-size:16px;max-width:610px;margin:0 0 19px}.hero-date{color:#9db1ae;font-size:13px}.hero-stats{display:grid;grid-template-columns:repeat(2,minmax(138px,1fr));width:40%;max-width:450px;gap:11px;flex-shrink:0}.stat{display:flex;flex-direction:column;align-items:flex-start;text-align:left;background:#ffffff0b;border:1px solid #ffffff25;border-radius:13px;padding:14px 17px;gap:5px;color:#d9e5e1;font-size:14px;min-height:95px}.num{font-size:30px;line-height:1.15;font-weight:750;color:#fff;font-variant-numeric:tabular-nums}.stat-action .num{color:var(--green)}.stat-action:hover{background:#ffffff18}.small-arrow{color:var(--green)}
+.workspace{display:grid;grid-template-columns:224px minmax(0,1fr);gap:26px;margin-top:28px;align-items:start}aside{padding:16px 0;position:sticky;top:90px}.side-title{color:#65737b;font-size:13px;font-weight:650;padding:0 13px;margin:0 0 12px;letter-spacing:.04em}nav{display:grid;gap:5px}.view,.area{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid transparent;background:transparent;border-radius:8px;padding:10px 13px;font-size:15px;width:100%;min-height:43px}.view:hover,.area:hover{background:#eaf0ed}.selected{background:#e6efdb!important;border-color:#d8e5cb!important;font-weight:700;color:#365524}.nav-icon{font-size:20px;width:21px;line-height:1}.side-count{margin-left:auto;min-width:22px;text-align:right;color:#77877e;font-size:13px;font-variant-numeric:tabular-nums}.selected .side-count{color:#426a22}.muscle-title{margin-top:28px}.area-dot{width:10px;height:10px;border-radius:3px;background:var(--area-color,#a8b1b4)}.side-annotation{margin:26px 13px 0;font-size:13px;color:#78848b;line-height:1.75;border-top:1px solid var(--line);padding-top:15px}.catalog{min-width:0}.catalog-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 16px}h2{margin:0 0 3px;font-size:26px;letter-spacing:-.03em;line-height:1.4}#resultSummary{margin:0;color:var(--muted);font-size:14px}.view-options{display:flex;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px;flex-shrink:0}.view-options button{width:39px;height:36px;font-size:20px;line-height:1;background:transparent;border-radius:7px;color:#869096}.view-options button[aria-pressed=true]{background:#e8f0e1;color:#375d27}.filters{display:flex;gap:12px;margin-bottom:18px}.search{display:flex;align-items:center;gap:10px;flex:1;min-width:140px;height:49px;border:1px solid #dce3e5;border-radius:10px;background:#fff;padding:0 13px}.search>span{font-size:28px;color:#82918b;line-height:1}.search input{outline:none!important;min-width:0;width:100%;border:0;background:transparent;font-size:15px;outline-offset:0;color:var(--ink)}.search:focus-within{border-color:#82a765;box-shadow:0 0 0 3px #c7dfb44b}.search button{background:transparent;color:var(--muted);font-size:22px;line-height:1;padding:4px}.select-wrap{position:relative;background:#fff;border:1px solid #dce3e5;border-radius:10px;width:160px;flex-shrink:0;display:flex;align-items:center}.select-wrap:after{content:"⌄";font-size:18px;color:#64766d;position:absolute;right:13px;top:10px;pointer-events:none}.select-wrap select{appearance:none;padding:12px 33px 12px 14px;border:0;background:transparent;width:100%;font-size:14px}.active-filters{margin:-6px 0 14px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}.filter-chip{display:flex;gap:8px;align-items:center;padding:6px 10px;border-radius:20px;background:#e7efda;color:#34552b;font-size:13px;font-weight:650}.filter-chip button{background:transparent;font-size:17px;line-height:1}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.equipment-card{background:#fff;border:1px solid #dfe6e6;border-radius:14px;overflow:hidden;min-width:0;position:relative;display:flex;flex-direction:column;transition:transform .15s,border-color .15s,box-shadow .15s}.equipment-card:hover{border-color:#b8cda9;box-shadow:0 7px 18px #14232a0c;transform:translateY(-2px)}.media{width:100%;display:block;position:relative;aspect-ratio:4/3;background:#dfe5e6;overflow:hidden;cursor:pointer;padding:0}.media img{width:100%;height:100%;object-fit:cover;object-position:center 53%;display:block;transition:transform .25s}.equipment-card:hover .media img{transform:scale(1.025)}.photo-badge{position:absolute;bottom:9px;left:9px;border-radius:6px;background:#10232ac9;color:#fff;padding:4px 8px;font-size:12px;font-weight:600;backdrop-filter:blur(6px)}.favorite{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:100%;background:#fff;box-shadow:0 2px 10px #14232a25;font-size:24px;line-height:1;color:#203830;z-index:2;display:grid;place-items:center}.favorite.is-saved{background:var(--green);color:#273c19}.card-info{padding:15px 15px 14px;flex:1;display:flex;flex-direction:column;gap:8px}.card-meta{display:flex;justify-content:space-between;gap:5px;align-items:center;font-size:12px;color:#67767a}.status{font-size:12px;color:#52703d;font-weight:650;background:#eef4e9;border-radius:5px;padding:2px 7px;white-space:nowrap}.status.pending{color:#9a6019;background:#fff1dc}.status.likely{color:#517066;background:#e9f3ef}.card-title{display:block;text-align:left;background:transparent;padding:0;font-size:18px;font-weight:750;line-height:1.35;letter-spacing:-.02em}.card-subtitle{font-size:12px;color:#7f8c91;line-height:1.3;min-height:17px}.muscle-tags{display:flex;flex-wrap:wrap;gap:5px}.tag{padding:3px 8px;background:#f1f4f3;border-radius:5px;color:#485c57;font-size:12px;line-height:1.4;font-weight:550;white-space:nowrap}.tag.pending{background:#fff1dc;color:var(--amber)}.card-move{margin:3px 0 0;color:#43535a;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.details-btn{display:flex;align-items:center;justify-content:center;background:#f4f7f2;border:1px solid #e5ece2;border-radius:8px;padding:8px;margin-top:auto;font-size:14px;font-weight:650;color:#375828}.details-btn:hover{background:#e5efdd}.background-badge{color:#74828a;font-size:12px}
+.cards.list{display:flex;flex-direction:column;gap:9px}.cards.list .equipment-card{display:grid;grid-template-columns:138px 1fr;min-height:152px}.cards.list .media{height:100%;aspect-ratio:unset}.cards.list .card-info{display:grid;grid-template-columns:minmax(100px,1.2fr) minmax(100px,1fr) auto;grid-template-rows:auto auto auto;align-items:start;column-gap:16px;padding:14px 52px 14px 16px}.cards.list .card-meta{grid-column:1/-1;justify-content:flex-start;gap:10px}.cards.list .card-title{grid-column:1}.cards.list .card-subtitle{grid-column:1;grid-row:3}.cards.list .muscle-tags{grid-column:2;grid-row:2}.cards.list .card-move{grid-column:2;grid-row:3}.cards.list .details-btn{grid-column:3;grid-row:2 / 4;margin:0;align-self:center;min-width:86px}.cards.list .favorite{top:10px;right:10px;box-shadow:none;background:#f0f4ef}.cards.list .favorite.is-saved{background:var(--green)}.empty{text-align:center;padding:65px 20px;background:#fff;border:1px dashed #dce5df;border-radius:14px;color:var(--muted)}.empty strong{color:var(--ink);font-size:20px}.empty button{background:var(--dark);color:#fff;padding:8px 15px;border-radius:8px}footer{margin-top:40px;color:#65737b;border-top:1px solid var(--line);padding:22px 0 2px;font-size:14px;line-height:1.6}footer span{font-size:13px;color:#879198}
+dialog{border:0;border-radius:18px;background:#fff;padding:0;width:min(980px,calc(100vw - 32px));max-width:none;max-height:92vh;color:var(--ink);box-shadow:0 22px 60px #07101977}dialog::backdrop{background:#0b1617b0;backdrop-filter:blur(3px)}.dialog-wrap{position:relative;display:grid;grid-template-columns:43% 57%}.dialog-close{position:absolute;right:12px;top:12px;z-index:3;background:#f2f4f3;border-radius:50%;width:40px;height:40px;font-size:26px;line-height:1;color:#34453c}.photo-panel{background:#182329;border-radius:18px 0 0 18px;padding:20px;display:flex;flex-direction:column;justify-content:center;min-height:400px}.photo-stage{position:relative;min-height:300px;display:flex;align-items:center;justify-content:center}.photo-stage img{max-width:100%;max-height:64vh;object-fit:contain;display:block;border-radius:9px}.photo-number{position:absolute;bottom:8px;left:8px;background:#14232abf;color:#fff;padding:4px 8px;border-radius:6px;font-size:12px}.thumbs{display:flex;gap:8px;overflow:auto;justify-content:center;margin-top:11px}.thumbs button{padding:2px;width:65px;height:64px;flex-shrink:0;background:transparent;border:2px solid transparent;border-radius:7px;overflow:hidden}.thumbs button.active{border-color:var(--green)}.thumbs img{width:100%;height:100%;object-fit:cover;border-radius:3px}.detail-content{padding:35px 29px 24px;min-width:0}.detail-top{display:flex;align-items:center;gap:8px;margin:4px 35px 9px 0}.detail-content h2{font-size:28px;line-height:1.3;margin-right:20px}.detail-en{color:var(--muted);font-size:14px;margin-top:4px}.detail-actions{display:flex;gap:9px;margin:17px 0 19px}.detail-save,.note-save{border-radius:8px;padding:10px 15px;background:var(--dark);color:#fff;font-size:14px;font-weight:650}.detail-save.is-saved{background:var(--green);color:#254024}.detail-section{border-top:1px solid var(--line);padding:15px 0}.detail-section h3{margin:0 0 8px;font-size:14px;color:#63706a}.detail-section p{margin:0;font-size:15px;line-height:1.65}.detail-block{display:grid;gap:11px}.detail-block>div{display:grid;grid-template-columns:70px 1fr;gap:10px;font-size:15px;line-height:1.5}.detail-block>div span{color:#78847f;font-size:14px}.move-list{display:flex;flex-wrap:wrap;gap:6px}.move-list .tag{font-size:14px;padding:5px 9px}.detail-warning{color:#9a6019;background:#fff4e2;border-radius:8px;padding:10px 12px;font-size:14px;margin:12px 0}.detail-content textarea{resize:vertical;width:100%;min-height:80px;max-height:180px;border-radius:8px;border:1px solid #d9e2dd;padding:10px;font-size:14px;outline:none}.note-row{display:flex;align-items:center;gap:10px;margin-top:8px}.note-row span{color:#7c8881;font-size:12px}#toast{display:none;position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#15252b;color:#fff;padding:12px 20px;border-radius:10px;z-index:30;font-size:14px;box-shadow:0 7px 20px #0003}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(min-width:1330px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1040px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.workspace{grid-template-columns:190px minmax(0,1fr);gap:18px}.hero{padding:27px}.hero-stats{width:43%;grid-template-columns:repeat(2,minmax(100px,1fr))}.stat{padding:12px}.cards.list .card-info{grid-template-columns:1fr 1fr;gap:9px}.cards.list .details-btn{grid-row:4;grid-column:1/-1;max-width:110px}}
+@media(max-width:720px){main{padding:13px}.topbar{height:62px;padding:0 15px}.brand strong{font-size:16px}.brand-mark{width:36px;height:36px}.hero{flex-direction:column;align-items:stretch;gap:20px;padding:24px 20px;border-radius:14px}.hero h1{font-size:31px}.hero-copy p{font-size:15px}.hero-stats{width:100%;max-width:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.stat{min-height:80px;padding:9px 7px;font-size:11px;line-height:1.45}.num{font-size:24px}.workspace{display:block;margin-top:18px}aside{position:static;padding:0 0 18px}.side-title,.side-annotation{display:none}aside nav{display:flex;overflow-x:auto;gap:6px;scrollbar-width:none}.view,.area{flex-shrink:0;width:auto;font-size:13px;min-height:38px;padding:8px 10px;gap:6px;white-space:nowrap;background:#fff;border-color:var(--line)}.area{min-height:34px;padding:6px 9px}.side-count{font-size:12px;min-width:0}.nav-icon{font-size:16px;width:auto}#areas{margin-top:10px}.area .side-count{display:none}.catalog-heading{margin:0 0 12px}h2{font-size:23px}.filters{gap:7px;margin-bottom:13px}.select-wrap{width:116px}.select-wrap select,.search input{font-size:13px}.search{padding:0 8px;height:44px;gap:5px}.search>span{font-size:23px}.cards{gap:9px}.equipment-card{border-radius:10px}.media{aspect-ratio:5/4}.card-info{padding:10px;gap:6px}.card-title{font-size:16px}.card-meta{font-size:11px;gap:3px}.status{font-size:11px;padding:2px 5px}.card-subtitle{font-size:11px}.tag{font-size:11px;padding:3px 6px}.card-move{font-size:13px}.favorite{top:7px;right:7px;width:31px;height:31px;font-size:21px}.photo-badge{font-size:11px;bottom:6px;left:6px}.details-btn{font-size:13px;padding:6px}.cards.list .equipment-card{grid-template-columns:100px 1fr}.cards.list .card-info{display:flex;padding:12px 40px 12px 10px;gap:7px}.cards.list .card-subtitle{min-height:0}.cards.list .details-btn{max-width:none}.dialog-wrap{display:block}.photo-panel{border-radius:18px 18px 0 0;padding:15px;min-height:0}.photo-stage{min-height:0}.photo-stage img{max-height:43vh}.detail-content{padding:24px 18px 18px}.detail-content h2{font-size:24px}.detail-top{margin-top:0}.dialog-close{background:#fff}.header-btn{padding:8px 12px;gap:8px}.hero-date{font-size:12px}}
+@media(max-width:370px){.cards{grid-template-columns:1fr}.media{aspect-ratio:4/3}.hero-stats{grid-template-columns:repeat(2,1fr)}.stat{font-size:13px;min-height:70px}.num{font-size:25px}}
+
+/* ---------- Training plan / app shell ---------- */
+body[data-view="plan"] .header-tools{display:none}
+#planView{max-width:752px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left)) 48px max(16px,env(safe-area-inset-right));font-size:1.0625rem;line-height:1.5}
+#planView[hidden],#catalogView[hidden]{display:none!important}
+.top-mode-switch{display:none}
+.plan-hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:#15252b;background-image:radial-gradient(ellipse at 96% 0%,#34533a 0%,transparent 48%);color:#fff;border-radius:22px;padding:26px 26px 24px}
+.plan-hero-copy{min-width:0;position:relative;z-index:1}
+.plan-eyebrow{font-size:.75rem;color:var(--green);font-weight:700;letter-spacing:.09em}
+.plan-hero h1{font-size:2.125rem;line-height:1.1;letter-spacing:-.035em;margin:8px 0 4px;font-weight:800;color:#fff}
+.plan-goal{font-size:1.125rem;line-height:1.35;font-weight:650;color:var(--green);margin:0 0 8px}
+.plan-sub{font-size:.9375rem;line-height:1.6;color:#d6e2df;margin:0 0 12px;max-width:36rem}
+.plan-br{display:none}
+.plan-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.plan-tag{border:1px solid #ffffff2b;background:#ffffff0d;border-radius:999px;padding:5px 9px;font-size:.75rem;line-height:1.3;color:#e0ebe6}
+.plan-profile{font-size:.8125rem;line-height:1.45;color:#a9bbb6}
+.plan-week{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:108px}
+.plan-ring{--p:0;width:104px;height:104px;flex-shrink:0;border-radius:50%;background:conic-gradient(var(--green) calc(var(--p) * 1%),#ffffff24 0);display:grid;place-items:center;position:relative}
+.plan-ring:before{content:"";position:absolute;inset:8px;border-radius:50%;background:#15252b}
+.plan-ring span{position:relative;font-size:1.35rem;line-height:1;font-weight:750;color:#fff;font-variant-numeric:tabular-nums}
+.plan-week-label{font-size:.75rem;color:#d6e2df;font-weight:650}
+.plan-week-range{font-size:.6875rem;color:#9db1ae;text-align:center}
+.plan-safety{display:flex;gap:10px;align-items:flex-start;background:#fff4e2;border:1px solid #f0d6ab;border-radius:16px;padding:12px 14px;margin:14px 0 0;color:#63410e;font-size:.875rem;line-height:1.55}
+.plan-safety strong{white-space:nowrap;color:#7a4f12}
+.plan-controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 16px;margin:20px 0 8px}
+.plan-control-label{font-size:.8125rem;color:var(--muted);font-weight:650}
+.plan-version{display:inline-flex;align-items:center;background:#e9eeea;border:1px solid #dde6df;border-radius:12px;padding:3px;gap:2px}
+.plan-version button{min-height:44px;min-width:86px;padding:0 14px;border-radius:9px;background:transparent;color:#53635b;font-size:.875rem;font-weight:650}
+.plan-version button[aria-pressed="true"]{background:#fff;color:#365524;box-shadow:0 1px 3px #14232a1f}
+.plan-section{margin-top:22px;scroll-margin-top:84px}
+.plan-section-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:flex-end;margin-bottom:12px}
+.plan-section-head h2{margin:0;font-size:1.375rem;line-height:1.25;letter-spacing:-.02em;color:var(--ink)}
+.plan-section-head p{margin:0;color:var(--muted);font-size:.8125rem;line-height:1.45;max-width:40rem}
+.plan-days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.plan-days.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plan-day{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:102px;padding:14px;border-radius:18px;background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:0 1px 2px #14232a08}
+.plan-day:active{transform:scale(.99)}
+.plan-day[aria-pressed="true"]{border-color:#426a22;background:#f4f8ef;box-shadow:inset 0 0 0 1.5px #426a22}
+.plan-day-name{font-size:1rem;line-height:1.3;font-weight:700}
+.plan-day-focus{font-size:.75rem;line-height:1.35;color:var(--muted)}
+.plan-day-done{position:absolute;right:10px;top:10px;width:23px;height:23px;border-radius:50%;background:#e6efdb;color:#365524;display:grid;place-items:center;font-size:.75rem;font-weight:800}
+.plan-session{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 1px 2px #14232a08}
+.plan-session-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:flex-start}
+.plan-session-head h2{margin:3px 0 0;font-size:1.5rem;line-height:1.25;letter-spacing:-.025em}
+.plan-session-head p{margin:5px 0 0;color:var(--muted);font-size:.8125rem;line-height:1.45}
+.plan-session-stats{display:flex;flex-wrap:wrap;gap:6px 12px;color:var(--muted);font-size:.8125rem;line-height:1.4}
+.plan-session-stats strong{color:var(--ink);font-weight:700}
+.plan-details{border-top:1px solid var(--line);margin-top:16px}
+.plan-details summary,.plan-detail-card summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:11px 0;font-size:.9375rem;line-height:1.4;font-weight:650;cursor:pointer}
+.plan-details summary::-webkit-details-marker,.plan-detail-card summary::-webkit-details-marker{display:none}
+.plan-details summary:focus-visible,.plan-detail-card summary:focus-visible{outline:2px solid #6b9e39;outline-offset:3px;border-radius:8px}
+.plan-details summary:after,.plan-detail-card summary:after{content:"⌄";font-size:1rem;color:var(--muted);transition:transform .2s ease;flex-shrink:0}
+.plan-details[open] summary:after,.plan-detail-card[open] summary:after{transform:rotate(180deg)}
+.plan-details-summary-meta{font-size:.75rem;font-weight:500;color:var(--muted);margin-left:auto}
+.plan-details ul{list-style:disc;margin:0 0 12px;padding-left:1.25rem;color:#4c5d55;font-size:.8125rem;line-height:1.6}
+.plan-details li{margin:4px 0}
+.plan-exercises{list-style:none;margin:0;padding:0}
+.plan-exercise{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.plan-exercise-main{min-width:0}
+.plan-exercise-title{font-size:1.0625rem;line-height:1.35;font-weight:700;color:var(--ink)}
+.plan-exercise-meta{font-size:.8125rem;line-height:1.45;color:var(--muted);margin-top:4px}
+.plan-exercise-note{font-size:.8125rem;line-height:1.5;color:#4c5d55;margin-top:4px}
+.plan-exercise-alt{font-size:.75rem;line-height:1.45;color:#5b6b63;margin-top:3px}
+.plan-eq{display:inline-flex;align-items:center;gap:5px;min-height:44px;margin-top:7px;padding:0 12px;border-radius:999px;border:1px solid #d6e2cb;background:#edf3e6;color:#365524;font-size:.75rem;line-height:1.2;font-weight:650}
+.plan-eq:active{transform:scale(.98)}
+.plan-eq span+span{color:#5b7351;font-weight:500}
+.plan-check{width:44px;height:44px;border-radius:50%;border:1.5px solid #c9d3cd;background:#fff;display:grid;place-items:center;flex-shrink:0;color:#fff;padding:0}
+.plan-check svg{width:22px;height:22px;opacity:0}
+.plan-check[aria-pressed="true"]{background:#2f5d2b;border-color:#2f5d2b}
+.plan-check[aria-pressed="true"] svg{opacity:1}
+.plan-check:active{transform:scale(.96)}
+.plan-cardio{margin-top:14px;padding:12px 14px;border-radius:14px;background:#f4f8ef;border:1px solid #dbe7d1;color:#3d5232;font-size:.8125rem;line-height:1.55}
+.plan-cardio strong{display:block;color:#2f4f24;font-size:.875rem;margin-bottom:2px}
+.plan-complete{width:100%;min-height:52px;margin-top:18px;border-radius:14px;background:#15252b;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-size:1rem;line-height:1.2;font-weight:700}
+.plan-complete[aria-pressed="true"]{background:#e6efdb;color:#365524;border:1px solid #cfe0c5}
+.plan-complete:active{transform:scale(.99)}
+.plan-notes{margin-top:22px}
+.plan-detail-card{background:#fff;border:1px solid var(--line);border-radius:18px;margin-top:10px;overflow:hidden;box-shadow:0 1px 2px #14232a08}
+.plan-detail-card>summary{padding:13px 16px}
+.plan-detail-body{padding:0 16px 16px;color:#4c5d55;font-size:.8125rem;line-height:1.65}
+.plan-detail-body h3{font-size:.9375rem;line-height:1.4;color:var(--ink);margin:14px 0 4px}
+.plan-detail-body h3:first-child{margin-top:0}
+.plan-detail-body ul{margin:0;padding-left:1.2rem}
+.plan-detail-body li{margin:4px 0}
+.plan-detail-body p{margin:8px 0 0}
+.plan-footer{margin:26px 0 0;padding-top:14px;border-top:1px solid var(--line);color:#5f6d66;font-size:.75rem;line-height:1.65}
+.plan-days-meta{color:var(--muted);font-size:.8125rem}
+/* bottom navigation, phone */
+.app-tabs{position:fixed;left:50%;bottom:calc(8px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;width:min(360px,92vw);display:grid;grid-template-columns:repeat(2,1fr);gap:4px;padding:4px;background:rgba(21,37,43,.9);border:1px solid #ffffff29;border-radius:28px;box-shadow:0 8px 28px #0710193d;-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}
+.app-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:14px;background:transparent;color:#ffffffc7;font-size:.6875rem;line-height:1.2;font-weight:650}
+.app-tab svg{width:22px;height:22px}
+.app-tab[aria-current="page"]{color:var(--green);background:#ffffff12}
+.app-tab:active{transform:scale(.97)}
+/* desktop mode switch and layout */
+.top-mode-switch{align-items:center;gap:2px;padding:3px;background:#e9eeea;border:1px solid #dde6df;border-radius:11px}
+.top-mode-switch button{min-height:36px;padding:0 14px;border-radius:8px;background:transparent;color:#53635b;font-size:.875rem;font-weight:650}
+.top-mode-switch button[aria-pressed="true"]{background:#fff;color:#365524;box-shadow:0 1px 3px #14232a1f}
+.plan-adapt{font-size:.8125rem;line-height:1.5;color:#53635b;margin:0 0 2px;padding:9px 12px;border-radius:12px;background:#eef4e8;border:1px solid #dce8d2}
+@media(min-width:900px){
+ .top-mode-switch{display:inline-flex}
+ .app-tabs{display:none}
+ .topbar{display:grid;grid-template-columns:1fr auto 1fr}
+ .brand{justify-self:start}
+ .header-tools{justify-self:end}
+ .top-mode-switch{justify-self:center}
+ .plan-days{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .plan-days.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:899px){
+ #catalogView{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+ #planView{padding-bottom:calc(116px + env(safe-area-inset-bottom))}
+ #toast{bottom:calc(96px + env(safe-area-inset-bottom))}
+}
+@media(max-width:480px){
+ .plan-hero{padding:22px 20px;gap:14px}
+ .plan-br{display:inline}
+ .plan-week{min-width:92px}
+ .plan-ring{width:88px;height:88px}
+ .plan-ring span{font-size:1.15rem}
+ .plan-sub{font-size:.9rem;line-height:1.55}
+ .plan-days{gap:8px}
+ .plan-day{padding:12px;min-height:96px}
+ .plan-session{padding:16px}
+ .plan-session-head h2{font-size:1.375rem}
+}
+@media(max-width:380px){
+ .plan-hero{grid-template-columns:1fr;gap:16px;padding:22px 20px}
+ .plan-week{display:grid;grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;row-gap:2px;align-items:center;justify-items:start;min-width:0}
+ .plan-ring{grid-column:1;grid-row:1 / span 2;width:88px;height:88px}
+ .plan-ring span{font-size:1.15rem}
+ .plan-week-label{grid-column:2;grid-row:1;align-self:end}
+ .plan-week-range{grid-column:2;grid-row:2;text-align:left;align-self:start}
+}
+@media(prefers-reduced-motion:reduce){
+ .plan-day,.plan-eq,.plan-check,.plan-complete,.plan-details summary:after,.plan-detail-card summary:after{transition:none!important}
+ .plan-day:active,.plan-eq:active,.plan-check:active,.plan-complete:active{transform:none!important}
+}
+@media(prefers-reduced-transparency:reduce){
+ .app-tabs{background:#15252b;backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+
+
+/* ===== Apple Health / Fitness inspired redesign ===== */
+:root{
+  --ink:#1d1d1f;--muted:#6e6e73;--muted-2:#8e8e93;--line:#d2d2d7;--bg:#f5f5f7;
+  --green:#34c759;--dark:#1c1c1e;--accent:#1f7a3d;--white:#fff;--amber:#a05a00;--soft:#edf8f0;
+  --surface:#ffffff;--surface-2:#f2f2f7;
+}
+body{background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+body[data-view="plan"] .header-tools,body[data-view="weight"] .header-tools{display:none}
+.eyebrow{color:var(--accent);font-size:.75rem;font-weight:700;letter-spacing:.04em}
+.topbar{height:60px;background:rgba(255,255,255,.86);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);border-bottom:1px solid var(--line);padding:0 max(20px,calc((100vw - 1180px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{gap:10px}
+.brand-mark{width:38px;height:38px;background:var(--accent);border-radius:11px;grid-template-columns:repeat(4,3px);gap:2px}
+.brand-mark span{background:#fff;border-radius:1px;height:18px}
+.brand strong{font-size:16px;letter-spacing:-.01em;color:var(--ink)}
+.brand small{font-size:11px;letter-spacing:.04em;color:var(--muted);margin-top:3px}
+.header-btn{background:var(--surface-2);color:var(--ink);border:1px solid var(--line);box-shadow:none;padding:8px 12px;border-radius:999px;font-size:13px;font-weight:650;gap:6px;display:flex;align-items:center}
+.header-btn span{color:var(--accent);font-size:14px}
+.export-menu{top:46px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 34px rgba(0,0,0,.14);padding:6px}
+.export-menu button{padding:10px 12px;border-radius:9px;font-size:14px}
+.export-menu button:hover{background:var(--surface-2)}
+.top-mode-switch{display:none;align-items:center;gap:2px;padding:3px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
+.top-mode-switch button{min-height:36px;padding:0 16px;border-radius:9px;background:transparent;color:var(--muted);font-size:14px;font-weight:600;box-shadow:none}
+.top-mode-switch button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+#catalogView{max-width:1180px;margin:0 auto;padding:22px 20px 56px}
+#planView,#weightView{max-width:752px;margin:0 auto;padding:22px max(16px,env(safe-area-inset-left)) 48px max(16px,env(safe-area-inset-right));font-size:1.0625rem;line-height:1.5}
+#catalogView[hidden],#planView[hidden],#weightView[hidden]{display:none!important}
+/* library */
+.library-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;padding:8px 0 14px}
+.library-head-copy h1,.plan-title-block h1,.weight-title-block h1{font-size:2.125rem;line-height:1.08;letter-spacing:-.04em;font-weight:800;color:var(--ink);margin:5px 0 6px}
+.library-head-copy p,.weight-title-block p{color:var(--muted);font-size:.9375rem;line-height:1.5;margin:0;max-width:36rem}
+.library-summary{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;color:var(--muted);font-size:.8125rem;line-height:1.35;padding-bottom:4px}
+.library-summary strong{font-size:1.0625rem;color:var(--ink);font-weight:700;margin-right:4px}
+.library-summary .summary-link{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 2px;background:transparent;color:var(--accent);font-size:.8125rem;font-weight:650}
+.library-tools{display:flex;gap:10px;align-items:center;margin:0 0 14px}
+.library-view .search{height:46px;border-radius:13px;border:1px solid var(--line);background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.03);padding:0 13px;gap:8px}
+.library-view .search>span{font-size:24px;color:var(--muted-2)}
+.library-view .search input{font-size:15px;color:var(--ink)}
+.library-view .search:focus-within{border-color:#9cc9aa;box-shadow:0 0 0 3px rgba(52,199,89,.12)}
+.library-view .select-wrap{height:46px;border-radius:13px;border:1px solid var(--line);background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.03);width:164px}
+.library-view .select-wrap select{font-size:15px;color:var(--ink);padding:0 24px 0 12px}
+.library-filters{display:grid;gap:9px;margin-bottom:12px}
+.filter-row{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:1px 0 3px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.filter-row::-webkit-scrollbar{display:none}
+.library-view .view,.library-view .area{width:auto;min-height:40px;padding:0 13px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:14px;font-weight:600;flex-shrink:0}
+.library-view .view.selected,.library-view .area.selected{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.library-view .view .side-count{color:var(--muted-2);font-size:12px;font-weight:500;margin-left:2px}
+.library-view .view.selected .side-count{color:#d9efe0}
+.library-view .area .side-count{color:var(--muted-2)}
+.library-view .area.selected .side-count{color:#d9efe0}
+.area-dot{width:8px;height:8px;border-radius:50%}
+.library-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:18px 0 12px}
+.library-heading h2{font-size:1.375rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 3px}
+#resultSummary{color:var(--muted);font-size:.8125rem;margin:0}
+.view-options{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:3px;display:flex;gap:2px;flex-shrink:0}
+.view-options button{width:38px;height:36px;border-radius:8px;background:transparent;color:var(--muted-2);font-size:18px}
+.view-options button[aria-pressed="true"]{background:var(--soft);color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.library-view .equipment-card{position:relative;background:var(--surface);border:1px solid rgba(0,0,0,.04);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04),0 5px 18px rgba(0,0,0,.03)}
+.library-view .equipment-card .media{aspect-ratio:4/3;border-radius:0;background:#e9ebed}
+.library-view .equipment-card .media img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+.library-view .photo-badge{left:10px;bottom:10px;background:rgba(28,28,30,.66);border-radius:999px;padding:4px 8px;font-size:11px;letter-spacing:.02em;backdrop-filter:blur(10px)}
+.library-view .favorite{top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.88);color:var(--muted-2);box-shadow:0 1px 4px rgba(0,0,0,.12);font-size:18px}
+.library-view .favorite.is-saved{background:var(--accent);color:#fff}
+.library-view .card-info{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px}
+.library-view .card-meta{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;color:var(--muted);line-height:1.35;margin:0}
+.library-view .card-title{font-size:15px;line-height:1.35;font-weight:650;color:var(--ink);text-align:left;padding:0;background:transparent;margin:1px 0 0}
+.library-view .card-subtitle{color:var(--muted-2);font-size:11px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.library-view .muscle-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.library-view .tag{background:var(--surface-2);color:var(--muted);border-radius:999px;padding:3px 8px;font-size:11px;line-height:1.3}
+.library-view .card-move,.library-view .details-btn{display:none}
+.library-view .status{font-size:11px;padding:3px 7px;border-radius:999px;background:var(--soft);color:var(--accent);font-weight:600}
+.library-view .status.pending{background:#fff2df;color:var(--amber)}
+.library-view .status.likely{background:#eef4ff;color:#2457a6}
+.library-view .cards.list{display:flex;flex-direction:column;gap:10px}
+.library-view .cards.list .equipment-card{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:stretch}
+.library-view .cards.list .media{height:100%;aspect-ratio:auto;min-height:122px}
+.library-view .cards.list .card-info{justify-content:center;padding:14px 48px 14px 14px}
+.library-view .cards.list .card-title{font-size:16px}
+.library-view .active-filters{margin:0 0 12px}
+.library-view .empty{text-align:center;padding:42px 20px;background:var(--surface);border-radius:18px;color:var(--muted);border:1px solid var(--line)}
+.library-view .empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+.library-view .empty button{margin-top:12px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--accent);color:#fff;font-weight:650}
+.catalog-footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted-2);font-size:12px;line-height:1.65;text-align:center}
+/* plan */
+.plan-title-block{padding:8px 0 2px}
+.plan-title-block h1{font-size:2.125rem}
+.plan-goal{font-size:1.125rem;line-height:1.35;font-weight:650;color:var(--accent);margin:0 0 6px}
+.plan-view .plan-sub{font-size:.9375rem;line-height:1.55;color:var(--muted);margin:0 0 8px;max-width:36rem}
+.plan-br{display:none}
+.plan-profile{font-size:.8125rem;color:var(--muted-2);margin:0}
+.plan-week-card{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--dark);color:#fff;border-radius:22px;padding:18px 22px;margin:14px 0;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.plan-week-copy{display:grid;gap:3px}
+.plan-week-eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.04em;color:var(--green)}
+.plan-week-label{font-size:1.0625rem;line-height:1.35;font-weight:650;color:#fff}
+.plan-week-range{font-size:.75rem;line-height:1.45;color:#a1a1a6;margin:0}
+.plan-ring{width:96px;height:96px;flex-shrink:0;background:conic-gradient(var(--green) calc(var(--p)*1%),rgba(255,255,255,.18) 0)}
+.plan-ring:before{inset:8px;background:var(--dark)}
+.plan-ring span{font-size:1.35rem;font-weight:750;color:#fff}
+.plan-notice{display:flex;align-items:flex-start;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:12px 0 0;color:var(--muted);font-size:.8125rem;line-height:1.55}
+.plan-notice-icon{width:24px;height:24px;border-radius:50%;background:#fff2df;color:var(--amber);display:grid;place-items:center;font-weight:800;flex-shrink:0;font-size:13px}
+.plan-notice strong{display:block;color:var(--ink);font-size:.875rem;margin-bottom:1px}
+.plan-notice p{margin:0}
+.plan-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 8px}
+.plan-toolbar-label{font-size:.8125rem;color:var(--muted);font-weight:600}
+.plan-view .plan-version{background:var(--surface-2);border-color:var(--line);border-radius:12px;padding:3px}
+.plan-view .plan-version button{min-height:40px;min-width:86px;border-radius:9px;color:var(--muted);font-size:.875rem;font-weight:600}
+.plan-view .plan-version button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.plan-footnote{font-size:.8125rem;line-height:1.5;color:var(--muted);margin:8px 0 0}
+.plan-view .plan-section{margin-top:22px;scroll-margin-top:84px}
+.plan-view .plan-section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:4px 14px;margin-bottom:12px}
+.plan-view .plan-section-head h2{margin:0;font-size:1.375rem;line-height:1.25;letter-spacing:-.02em}
+.plan-view .plan-section-head p{margin:0;font-size:.8125rem;line-height:1.45;color:var(--muted)}
+#planSchedule{flex:1 1 100%;margin-top:1px}
+#planCardioTarget{flex:1 1 100%;color:var(--accent);font-weight:600}
+.plan-view .plan-days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:3px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+.plan-view .plan-days.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plan-view .plan-day{min-height:44px;padding:0 6px;display:flex;align-items:center;justify-content:center;gap:4px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:.875rem;font-weight:600;box-shadow:none}
+.plan-view .plan-day[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.plan-view .plan-day-focus{display:none}
+.plan-view .plan-day-name{font-size:.875rem;line-height:1.2}
+.plan-view .plan-day-done{width:18px;height:18px;background:var(--accent);color:#fff;font-size:11px;top:auto;right:auto;position:static}
+.plan-view .plan-session{background:var(--surface);border:1px solid rgba(0,0,0,.04);border-radius:22px;padding:18px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 6px 20px rgba(0,0,0,.03)}
+.plan-view .plan-session-head{gap:8px 16px}
+.plan-view .plan-session-head h2{font-size:1.5rem;line-height:1.25;letter-spacing:-.025em}
+.plan-view .plan-session-head p{font-size:.8125rem;color:var(--muted)}
+.plan-view .plan-session-stats{font-size:.8125rem;color:var(--muted);gap:6px 12px}
+.plan-view .plan-details{border-top:1px solid var(--line);margin-top:16px}
+.plan-view .plan-details summary,.plan-view .plan-detail-card summary{min-height:44px;padding:11px 0;font-size:.9375rem;font-weight:600;color:var(--ink)}
+.plan-view .plan-details-summary-meta{font-size:.75rem;color:var(--muted-2)}
+.plan-view .plan-details ul{color:var(--muted);font-size:.8125rem;line-height:1.65}
+.plan-view .plan-exercises{list-style:none;margin:0;padding:0}
+.plan-view .plan-exercise{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line)}
+.plan-view .plan-exercise-title{font-size:1.0325rem;line-height:1.35;font-weight:650}
+.plan-view .plan-exercise-meta{font-size:.8125rem;line-height:1.45;color:var(--muted);margin-top:3px}
+.plan-view .plan-exercise-note{font-size:.8125rem;line-height:1.5;color:var(--muted);margin-top:3px}
+.plan-view .plan-exercise-alt{font-size:.75rem;line-height:1.45;color:var(--muted-2);margin-top:2px}
+.plan-view .plan-eq{display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:5px 0 0 -4px;padding:0 4px;border:0;border-radius:8px;background:transparent;color:var(--accent);font-size:.75rem;font-weight:600}
+.plan-view .plan-eq span+span{color:var(--muted-2);font-weight:500}
+.plan-view .plan-check{position:relative;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#fff;padding:0;flex-shrink:0}
+.plan-view .plan-check:before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--surface);border:1.5px solid var(--line)}
+.plan-view .plan-check svg{position:relative;width:25px;height:25px;opacity:0;z-index:1}
+.plan-view .plan-check[aria-pressed="true"]:before{background:var(--accent);border-color:var(--accent)}
+.plan-view .plan-check[aria-pressed="true"] svg{opacity:1}
+.plan-view .plan-cardio{margin-top:14px;padding:12px 14px;border-radius:15px;background:var(--soft);border:0;color:var(--accent);font-size:.8125rem;line-height:1.55}
+.plan-view .plan-cardio strong{font-size:.875rem;color:var(--accent);margin-bottom:1px}
+.plan-view .plan-complete{width:100%;min-height:52px;margin-top:16px;border-radius:14px;background:var(--accent);color:#fff;font-size:1rem;font-weight:650;gap:8px}
+.plan-view .plan-complete[aria-pressed="true"]{background:var(--soft);color:var(--accent);border:1px solid #bfe0c8}
+.plan-view .plan-notes{margin-top:28px}
+.plan-note-group{background:var(--surface);border:1px solid rgba(0,0,0,.04);border-radius:20px;overflow:hidden;margin-top:10px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.plan-view .plan-detail-card{background:transparent;border:0;border-radius:0;margin:0;box-shadow:none;border-top:1px solid var(--line)}
+.plan-view .plan-detail-card:first-child{border-top:0}
+.plan-view .plan-detail-card>summary{padding:13px 16px}
+.plan-view .plan-detail-body{padding:0 16px 16px;color:var(--muted);font-size:.8125rem;line-height:1.65}
+.plan-view .plan-detail-body h3{font-size:.9375rem;line-height:1.4;color:var(--ink);margin:14px 0 4px}
+.plan-view .plan-detail-body h3:first-child{margin-top:0}
+.plan-view .plan-detail-body p{margin:8px 0 0}
+.plan-view .plan-footer{margin:26px 0 0;padding-top:14px;border-top:1px solid var(--line);color:var(--muted-2);font-size:.75rem;line-height:1.65}
+/* weight */
+.weight-title-block{padding:8px 0 2px}
+.weight-title-block h1{font-size:2.125rem}
+.weight-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 14px}
+.weight-stat{background:var(--surface);border:1px solid rgba(0,0,0,.04);border-radius:18px;padding:13px 14px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.weight-stat span{display:block;font-size:.75rem;color:var(--muted);line-height:1.35}
+.weight-stat strong{display:block;font-size:1.75rem;line-height:1.25;font-weight:750;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:2px}
+.weight-stat small{font-size:.75rem;color:var(--muted-2)}
+.weight-stat:nth-child(2) strong{color:var(--accent)}
+.weight-chart-card,.weight-form-card,.weight-log-card{background:var(--surface);border:1px solid rgba(0,0,0,.04);border-radius:20px;padding:16px;margin-top:12px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+.section-head h2{font-size:1.0625rem;line-height:1.3;letter-spacing:-.01em;margin:0}
+.section-head span{font-size:.75rem;color:var(--muted-2)}
+.weight-chart{width:100%;min-height:220px}
+.weight-chart svg{display:block;width:100%;height:auto;overflow:visible}
+.weight-hint,.weight-form-hint{font-size:.75rem;line-height:1.55;color:var(--muted-2);margin:6px 0 0}
+.weight-empty{padding:28px 10px;text-align:center;color:var(--muted-2);font-size:.8125rem}
+.weight-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.weight-form label{display:grid;gap:5px;font-size:.75rem;color:var(--muted);font-weight:600}
+.weight-form input{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 11px;font-size:15px;outline:none;min-width:0}
+.weight-form input:focus{border-color:#9cc9aa;box-shadow:0 0 0 3px rgba(52,199,89,.12)}
+.weight-form button{grid-column:1/-1;min-height:46px;border-radius:12px;background:var(--accent);color:#fff;font-size:15px;font-weight:650}
+.weight-entries{display:grid;gap:0;margin-top:4px}
+.weight-entry{display:flex;align-items:center;gap:10px;padding:2px 0;border-top:1px solid var(--line);min-height:48px}
+.weight-entry:first-child{border-top:0}
+.weight-entry .entry-date{flex:1;font-size:.8125rem;color:var(--muted)}
+.weight-entry strong{font-size:.9375rem;font-weight:650;font-variant-numeric:tabular-nums}
+.weight-entry button{min-height:44px;padding:0 8px;background:transparent;color:#c0342b;font-size:.75rem;font-weight:600}
+.weight-log-empty{padding:18px 0;color:var(--muted-2);font-size:.8125rem}
+.weight-footer{margin:24px 0 0;padding-top:14px;border-top:1px solid var(--line);color:var(--muted-2);font-size:.75rem;line-height:1.65}
+/* nav */
+.app-tabs{position:fixed;left:50%;bottom:calc(8px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;width:min(390px,92vw);display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);border-radius:28px;box-shadow:0 10px 32px rgba(0,0,0,.16);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}
+.app-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:14px;background:transparent;color:var(--muted);font-size:.6875rem;line-height:1.2;font-weight:650}
+.app-tab svg{width:22px;height:22px}
+.app-tab[aria-current="page"]{color:var(--accent);background:rgba(52,199,89,.12)}
+/* responsive */
+@media(min-width:900px){
+ .top-mode-switch{display:inline-flex}
+ .app-tabs{display:none}
+ .topbar{display:grid;grid-template-columns:1fr auto 1fr}
+ .brand{justify-self:start}
+ .header-tools{justify-self:end}
+ .top-mode-switch{justify-self:center}
+ .cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:899px){
+ #catalogView{padding:18px 16px calc(112px + env(safe-area-inset-bottom))}
+ #planView,#weightView{padding-bottom:calc(116px + env(safe-area-inset-bottom))}
+ #toast{bottom:calc(96px + env(safe-area-inset-bottom))}
+ .topbar{padding:0 16px;height:58px}
+}
+@media(max-width:480px){
+ .library-head-copy h1,.plan-title-block h1,.weight-title-block h1{font-size:2rem}
+ .plan-week-card{padding:16px 18px;gap:12px}
+ .plan-ring{width:84px;height:84px}
+ .plan-ring span{font-size:1.15rem}
+ .plan-br{display:inline}
+ .weight-stat{padding:11px 12px}
+ .weight-stat strong{font-size:1.5rem}
+ .plan-view .plan-session{padding:16px}
+ .plan-view .plan-session-head h2{font-size:1.375rem}
+}
+@media(max-width:380px){
+ .plan-title-block h1{font-size:1.85rem}
+ .plan-week-card{padding:14px 16px}
+ .plan-ring{width:76px;height:76px}
+ .weight-summary{gap:6px}
+ .weight-stat{padding:10px}
+ .weight-stat strong{font-size:1.35rem}
+ .weight-form{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ .app-tab,.plan-day,.plan-eq,.plan-check,.plan-complete,.plan-details summary:after,.plan-detail-card summary:after{transition:none!important}
+ .plan-day:active,.plan-eq:active,.plan-check:active,.plan-complete:active{transform:none!important}
+}
+@media(prefers-reduced-transparency:reduce){
+ .app-tabs{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+/* dialog polish */
+#detail{border-radius:22px;background:var(--surface)}
+.dialog-wrap{grid-template-columns:44% 56%}
+.photo-panel{background:#1c1c1e;border-radius:22px 0 0 22px}
+.detail-content{padding:32px 26px 22px}
+.detail-content h2{font-size:1.5rem}
+.detail-section h3{font-size:.875rem;color:var(--muted)}
+.detail-section p{font-size:.9375rem;line-height:1.65}
+.detail-block>div{font-size:.9375rem}
+.detail-en{font-size:.8125rem}
+
+@media(max-width:720px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.library-view .card-info{padding:11px 12px 13px}}
+@media(max-width:380px){.cards{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body data-view="plan">
+<header class="topbar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><div><strong>我的健身房</strong><small>训练 · 器械 · 体重</small></div></div>
+  <div class="top-mode-switch" role="group" aria-label="页面切换"><button type="button" data-app-view="plan" aria-pressed="true">训练</button><button type="button" data-app-view="catalog" aria-pressed="false">器械</button><button type="button" data-app-view="weight" aria-pressed="false">体重</button></div>
+  <div class="header-tools"><button class="header-btn" id="exportBtn" aria-haspopup="true" aria-expanded="false">导出清单 <span>⌄</span></button><div class="export-menu" id="exportMenu" hidden><button data-export="csv">导出 CSV 表格</button><button data-export="json">导出 JSON 数据</button><button data-export="selected">导出收藏清单（CSV）</button></div></div>
+</header>
+<main id="catalogView" class="library-view" hidden>
+  <header class="library-head">
+    <div class="library-head-copy">
+      <div class="eyebrow">私人训练器械档案</div>
+      <h1>器械库</h1>
+      <p>按部位、类型或动作查找；每类一张实拍主图。</p>
+    </div>
+    <div class="library-summary" aria-label="器械统计">
+      <span><strong id="allCount">—</strong>类别</span>
+      <span><strong id="verifiedCount">—</strong>已识别</span>
+      <button type="button" id="pendingStat" class="summary-link"><strong id="pendingCount">—</strong>待确认</button>
+      <span><strong id="imageCount">—</strong>主图</span>
+    </div>
+  </header>
+
+  <div class="library-tools">
+    <label class="search"><span aria-hidden="true">⌕</span><input id="query" placeholder="搜索器械、肌群…" aria-label="搜索器械、肌群、动作或编号"><button id="clearSearch" aria-label="清空搜索" hidden>×</button></label>
+    <label class="select-wrap"><span class="sr-only">器械类型</span><select id="type"><option value="">全部类型</option><option>插销配重</option><option>挂片配重</option><option>辅助自重</option><option>自由重量</option><option>有氧</option></select></label>
+  </div>
+
+  <div class="library-filters">
+    <nav id="views" class="filter-row" aria-label="器械浏览方式">
+      <button class="view selected" data-view="all">全部<span class="side-count" id="navAll">0</span></button>
+      <button class="view" data-view="saved">收藏<span class="side-count" id="navSaved">0</span></button>
+      <button class="view" data-view="pending">待确认<span class="side-count" id="navPending">0</span></button>
+    </nav>
+    <nav id="areas" class="filter-row area-row" aria-label="训练部位"></nav>
+  </div>
+
+  <div class="library-heading">
+    <div><h2 id="catalogTitle">全部器械</h2><p id="resultSummary">正在加载器械...</p></div>
+    <div class="view-options" aria-label="显示方式"><button id="gridMode" aria-label="卡片视图" title="卡片视图" aria-pressed="true">▦</button><button id="listMode" aria-label="列表视图" title="列表视图" aria-pressed="false">☰</button></div>
+  </div>
+
+  <div id="activeFilters" class="active-filters" hidden></div>
+  <div id="cards" class="cards"></div>
+  <div class="empty" id="empty" hidden><strong>没有匹配的器械</strong><p>试试其他关键词，或者清除筛选。</p><button id="reset">清除筛选</button></div>
+
+  <footer class="catalog-footer">照片识别仅作为器械目录；不确定的设备请先核对现场铭牌。使用前请遵循器械说明。<br><span>收藏与备注保存在当前浏览器，导出可留存备份。</span></footer>
+</main>
+
+<main id="planView" class="plan-view" aria-label="训练计划">
+  <header class="plan-title-block" aria-labelledby="planTitle">
+    <div class="eyebrow">个人训练</div>
+    <h1 id="planTitle">训练计划</h1>
+    <p class="plan-goal">增肌减脂 · 8 周基础期</p>
+    <p class="plan-sub">固定器械为主，少量哑铃；<br class="plan-br">针对圆肩、骨盆前倾和踝稳定做调整。</p>
+    <p class="plan-profile">173 cm · <span id="planWeight">106.0</span> kg · <span id="planDaysMeta">4 天/周</span></p>
+  </header>
+
+  <section class="plan-week-card" aria-label="本周训练进度">
+    <div class="plan-week-copy">
+      <div class="plan-week-eyebrow">本周进度</div>
+      <div class="plan-week-label">完成训练</div>
+      <p class="plan-week-range" id="planWeekRange">本周</p>
+    </div>
+    <div class="plan-ring" id="planRing" role="img" aria-label="本周完成 0 次，共 4 次"><span id="planRingText">0/4</span></div>
+  </section>
+
+  <div class="plan-notice" role="note">
+    <span class="plan-notice-icon" aria-hidden="true">!</span>
+    <div><strong>开始前注意</strong><p>血压偏高、尿酸史、脚踝旧伤：不憋气、不跳跃、先热身；出现胸闷、头晕或关节刺痛立即停止。</p></div>
+  </div>
+
+  <div class="plan-toolbar">
+    <span class="plan-toolbar-label">训练频率</span>
+    <div class="plan-version" role="group" aria-label="每周训练天数">
+      <button type="button" data-plan-version="four" aria-pressed="true">4 天/周</button>
+      <button type="button" data-plan-version="three" aria-pressed="false">3 天/周</button>
+    </div>
+  </div>
+  <p class="plan-footnote">前 2 周：每个动作少做 1 组，RPE 6–7（还能做 3–4 次）；有氧 20–25 分钟。第 3 周起按表执行；有氧 25–30 分钟。</p>
+
+  <section class="plan-section" aria-labelledby="planWeekTitle">
+    <div class="plan-section-head">
+      <h2 id="planWeekTitle">本周安排</h2>
+      <p id="planSchedule"></p>
+      <p class="plan-cardio-target" id="planCardioTarget"></p>
+    </div>
+    <div id="planDays" class="plan-days" role="group" aria-label="选择训练日"></div>
+  </section>
+
+  <section class="plan-section" id="planSession" aria-label="本次训练"></section>
+
+  <section class="plan-notes" aria-label="健康与进阶说明">
+    <div class="plan-section-head">
+      <h2>健康与进阶</h2>
+      <p>体态、血压、尿酸、脚踝，以及 8 周节奏和饮食。</p>
+    </div>
+    <div class="plan-note-group">
+      <details class="plan-detail-card">
+        <summary>体态与健康提醒</summary>
+        <div class="plan-detail-body">
+          <h3>圆肩 / 头前伸</h3>
+          <ul>
+            <li>每个训练日热身做墙滑 8 次、收下巴 8 次。</li>
+            <li>优先划船、高位下拉、反向飞鸟；推胸时肩胛后缩，避免耸肩。</li>
+            <li>每天可加 1 次胸前拉伸 30 秒/侧。</li>
+          </ul>
+          <h3>骨盆前倾 / 下背紧</h3>
+          <ul>
+            <li>臀推、臀桥、死虫和核心稳定优先；顶端收尾骨，不要反弓腰。</li>
+            <li>每个训练日做髋屈肌拉伸 30 秒/侧；下背紧时先用腿举和器械划船，不急着深蹲或硬拉。</li>
+            <li>每日 5 分钟：墙滑 8、收下巴 8、髋屈肌拉伸 30 秒/侧、臀桥 10、死虫 8 次/侧。</li>
+          </ul>
+          <h3>血压 / 尿酸 / 脚踝</h3>
+          <ul>
+            <li>血压偏高：全程呼吸，用力时呼气；不做极限重量、长时间憋气和爆发力动作。静息血压持续 ≥140/90 或正在用药，先让医生确认强度。</li>
+            <li>尿酸史：训练前后补水，避免脱水、酒精和高糖饮料；不要用极低热量或断食快速减重；痛风发作期暂停。</li>
+            <li>脚踝旧伤：穿稳定鞋，不跳跃；前 4 周不做高冲击；单腿站立先扶稳，再逐步减少手扶。</li>
+          </ul>
+          <p>关节刺痛、胸闷、头晕或异常气短时立即停止训练；不确定的动作先问教练。本计划不替代医生、康复师或营养师意见。</p>
+        </div>
+      </details>
+      <details class="plan-detail-card">
+        <summary>8 周进阶规则</summary>
+        <div class="plan-detail-body">
+          <ul>
+            <li><strong>第 1–2 周：</strong>所有动作先做 2 组，RPE 6–7；熟悉座椅、档位和动作轨迹。</li>
+            <li><strong>第 3–4 周：</strong>复合动作 3 组、孤立动作 2 组，RPE 7；每组保留 2–3 次余力。</li>
+            <li><strong>第 5–8 周：</strong>RPE 7–8；某个动作连续 2 次在最高次数区间完成，下次加 1 个小档位或 2.5–5% 重量，回到最低次数。</li>
+            <li>RPE 记忆：6–7 = 还能做 3–4 次；8 = 还能做 2 次；不要做到力竭。</li>
+            <li>组间休息：腿举、推胸、划船、臀推 90–120 秒；孤立动作 60 秒。</li>
+            <li>不要连续两天练同一肌群；一周至少 1 天完全休息。第 6–7 周如果持续疲劳、睡眠差或动作质量下降，减量一周（组数减半、重量降 10–20%），再继续。</li>
+            <li>第 5 周起：如果踝部稳定，可把腿举换成哈克深蹲；先用轻重量、浅深度。</li>
+          </ul>
+        </div>
+      </details>
+      <details class="plan-detail-card">
+        <summary>营养、恢复与有氧</summary>
+        <div class="plan-detail-body">
+          <ul>
+            <li><strong>目标：</strong>每周体重下降 0.4–0.8 kg；如果掉秤过快且力量下降，增加一点主食。</li>
+            <li><strong>蛋白质：</strong>每天 160–180 g 左右，分 3–4 餐；优先鸡胸、鱼、蛋、奶、豆制品。肾功能异常或医生有限制时遵医嘱。</li>
+            <li><strong>热量：</strong>在当前饮食基础上每天减少 300–500 kcal 即可，不靠极低热量或断食；尿酸高时尤其避免暴瘦和脱水。</li>
+            <li><strong>水：</strong>每天 2.5–3 L（如医生限制饮水按医嘱）；少喝含糖饮料和酒精。</li>
+            <li><strong>睡眠：</strong>7–9 小时；睡眠不足会增加饥饿和训练疲劳。</li>
+            <li><strong>有氧：</strong>力量后 25–30 分钟 × 4；休息日快走 30 分钟 × 2（3 天版 × 2–3）；每周约 150–180 分钟。RPE 4–5（能说完整句子）。前 2 周可先 20–25 分钟。</li>
+            <li><strong>步数：</strong>日常步数每周提高约 1000 步，目标 7000–10000 步。</li>
+            <li>前 4 周不做 HIIT；之后如血压和脚踝稳定，可加 1–2 组短间歇。</li>
+            <li>记录：每周固定时间称重 1–2 次、量腰围 1 次；记录主要动作的重量和次数。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <footer class="plan-footer">本计划为一般健身建议，不替代医生、康复师或营养师意见。开始前建议确认静息血压；训练中如出现胸闷、头晕、关节刺痛或肿胀，请停止并就医。</footer>
+</main>
+
+<main id="weightView" class="weight-view" hidden aria-label="体重">
+  <header class="weight-title-block">
+    <div class="eyebrow">身体趋势</div>
+    <h1>体重</h1>
+    <p>记录每周趋势，不纠结单日波动；目标每周 -0.4–0.8 kg。</p>
+  </header>
+
+  <section class="weight-summary" aria-label="体重摘要">
+    <div class="weight-stat"><span>当前</span><strong id="weightCurrent">—</strong><small>kg</small></div>
+    <div class="weight-stat"><span>较起点</span><strong id="weightChange">—</strong><small>kg</small></div>
+    <div class="weight-stat"><span>BMI</span><strong id="weightBmi">—</strong></div>
+  </section>
+
+  <section class="weight-chart-card" aria-labelledby="weightChartTitle">
+    <div class="section-head"><h2 id="weightChartTitle">体重曲线</h2><span id="weightRange">—</span></div>
+    <div id="weightChart" class="weight-chart" role="img" aria-label="体重变化曲线"></div>
+    <p id="weightHint" class="weight-hint"></p>
+  </section>
+
+  <section class="weight-form-card" aria-labelledby="weightFormTitle">
+    <div class="section-head"><h2 id="weightFormTitle">记录体重</h2><span>每周 1–2 次即可</span></div>
+    <form id="weightForm" class="weight-form">
+      <label>日期<input type="date" id="weightDate" required></label>
+      <label>体重（kg）<input type="number" id="weightValue" inputmode="decimal" step="0.1" min="40" max="300" required></label>
+      <button type="submit">记录</button>
+    </form>
+    <p class="weight-form-hint">建议早晨、空腹、如厕后、同一台秤上称重。</p>
+  </section>
+
+  <section class="weight-log-card" aria-labelledby="weightLogTitle">
+    <div class="section-head"><h2 id="weightLogTitle">历史记录</h2><span id="weightCount">0 条</span></div>
+    <div id="weightEntries" class="weight-entries"></div>
+  </section>
+
+  <footer class="weight-footer">体重数据只保存在当前浏览器，不会上传。曲线用于观察趋势，不替代医生或营养师意见。</footer>
+</main>
+
+
+<dialog id="detail">
+  <div class="dialog-wrap">
+    <button id="closeDetail" class="dialog-close" aria-label="关闭详情">×</button>
+    <div class="photo-panel">
+      <div class="photo-stage"><img id="detailImage" alt=""><div class="photo-number" id="photoNumber"></div></div>
+    </div>
+    <div class="detail-content" id="detailContent"></div>
+  </div>
+</dialog>
+
+<nav class="app-tabs" aria-label="主导航">
+  <button type="button" class="app-tab" data-app-view="plan" aria-current="page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.4 12.3l2.4 2.4 4.8-5.2"/></svg>
+    <span>训练</span>
+  </button>
+  <button type="button" class="app-tab" data-app-view="catalog">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/></svg>
+    <span>器械</span>
+  </button>
+  <button type="button" class="app-tab" data-app-view="weight">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l4.5-5 3 3L20 7"/><path d="M15 7h5v5"/></svg>
+    <span>体重</span>
+  </button>
+</nav>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data/catalog.js"></script>
+<script src="data/training-plan.js"></script>
+<script>'use strict';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const imagePath=e=>e.image||'';
+const readLocal=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
+const writeLocal=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}};
+let favorites=new Set(readLocal('gym-catalog-favorites-v1',[])), notes=readLocal('gym-catalog-notes-v1',{}), items=[], current=null, view='all',area='',mode='grid';
+const areaDefs=[['胸部','#de9268'],['背部','#83a7c2'],['肩部','#b3a2da'],['手臂','#d9af69'],['腿部','#92b58b'],['臀部','#d18aa6'],['核心','#a5b9b7'],['有氧','#59aea6'],['待确认','#dbb078']];
+let toastTimer;
+const toast=msg=>{clearTimeout(toastTimer);$('#toast').textContent=msg;$('#toast').style.display='block';toastTimer=setTimeout(()=>$('#toast').style.display='none',2200)};
+const statusClass=e=>e.confidence==='待确认'?'pending':e.confidence==='较高'?'likely':'';
+const statusLabel=e=>e.confidence==='较高'?'较高把握':e.confidence==='确认'?'已确认':'待确认';
+const isFav=e=>favorites.has(e.id);
+const tag=(v,cl='')=>'<span class="tag '+cl+'">'+esc(v)+'</span>';
+function updateCounts(){
+ $('#imageCount').textContent=items.length;
+ const pending=items.filter(e=>e.confidence==='待确认').length;
+ $('#allCount').textContent=items.length;$('#verifiedCount').textContent=items.length-pending;$('#pendingCount').textContent=pending;
+ $('#navAll').textContent=items.length;$('#navSaved').textContent=items.filter(isFav).length;$('#navPending').textContent=pending;
+ $('#areas').innerHTML=areaDefs.map(([label,color])=>'<button class="area '+(area===label?'selected':'')+'" data-area="'+label+'"><span class="area-dot" style="--area-color:'+color+'"></span>'+label+'<span class="side-count">'+items.filter(e=>e.areas.includes(label)).length+'</span></button>').join('');
+ $('#views .selected')?.classList.remove('selected');$('#views [data-view="'+view+'"]')?.classList.add('selected');
+}
+function matches(e,q){
+ const hay=[e.id,e.name,e.en,e.type,e.areas.join(' '),e.primary,e.secondary,e.moves.join(' '),e.pattern,e.source,notes[e.id]||''].join(' ').toLowerCase();
+ return q.split(/\s+/).filter(Boolean).every(term=>hay.includes(term));
+}
+function filtered(){
+ let q=$('#query').value.toLowerCase().trim(),t=$('#type').value;
+ return items.filter(e=>(view!=='saved'||isFav(e))&&(view!=='pending'||e.confidence==='待确认')&&(!area||e.areas.includes(area))&&(!t||e.type===t)&&(!q||matches(e,q)));
+}
+function card(e){
+ return '<article class="equipment-card"><button class="media" data-open="'+e.id+'" aria-label="查看'+esc(e.name)+'照片"><img src="'+esc(imagePath(e))+'" alt="'+esc(e.name)+'实拍主图" loading="lazy" decoding="async"><span class="photo-badge">'+esc(e.id)+'</span></button><button class="favorite '+(isFav(e)?'is-saved':'')+'" data-fav="'+e.id+'" aria-pressed="'+isFav(e)+'" aria-label="'+(isFav(e)?'取消收藏':'收藏')+esc(e.name)+'">'+(isFav(e)?'★':'☆')+'</button><div class="card-info"><div class="card-meta"><span>'+esc(e.type)+(e.background?' · 背景实拍':'')+'</span><span class="status '+statusClass(e)+'">'+statusLabel(e)+'</span></div><button class="card-title" data-open="'+e.id+'">'+esc(e.name)+'</button><div class="card-subtitle">'+esc(e.en)+'</div><div class="muscle-tags">'+e.areas.map(a=>tag(a,a==='待确认'?'pending':'')).join('')+'</div><p class="card-move">'+esc(e.moves.join(' · '))+'</p><button class="details-btn" data-open="'+e.id+'">查看详情</button></div></article>';
+}
+function render(){
+ updateCounts();let found=filtered();let title=view==='saved'?'我的收藏':view==='pending'?'待确认器械':area?area+'训练器械':'全部器械';
+ $('#catalogTitle').textContent=title;$('#resultSummary').textContent='显示 '+found.length+' 个器械类别'+(found.some(x=>x.confidence==='待确认')?' · '+found.filter(x=>x.confidence==='待确认').length+' 项待确认':'');
+ $('#cards').innerHTML=found.map(card).join('');$('#cards').classList.toggle('list',mode==='list');$('#empty').hidden=!!found.length;
+ $('#gridMode').setAttribute('aria-pressed',mode==='grid');$('#listMode').setAttribute('aria-pressed',mode==='list');$('#clearSearch').hidden=!$('#query').value;
+ let chips=[];
+ if(area)chips.push(['area',area]);if($('#type').value)chips.push(['type',$('#type').value]);if($('#query').value)chips.push(['query','搜索：'+$('#query').value]);
+ $('#activeFilters').hidden=!chips.length;$('#activeFilters').innerHTML=chips.map(([key,label])=>'<span class="filter-chip">'+esc(label)+'<button data-clear="'+key+'" aria-label="移除'+esc(label)+'">×</button></span>').join('');
+}
+function setView(v){view=v;area='';$('#query').value='';$('#type').value='';render()}
+function toggleFav(id){
+ if(favorites.has(id)){favorites.delete(id);toast('已取消收藏')}else{favorites.add(id);toast('已加入收藏')}
+ if(!writeLocal('gym-catalog-favorites-v1',[...favorites]))toast('当前浏览器无法保存收藏');
+ render();if(current?.id===id)refreshDetailSave();
+}
+function refreshDetailSave(){
+ const b=$('#detailSave');if(!b||!current)return;b.textContent=isFav(current)?'★ 已收藏':'☆ 加入收藏';b.classList.toggle('is-saved',isFav(current));b.setAttribute('aria-pressed',isFav(current));
+}
+function openDetail(id){
+ current=items.find(e=>e.id===id);if(!current)return;const e=current;
+ $('#detailContent').innerHTML='<div class="detail-top"><span class="status '+statusClass(e)+'">'+statusLabel(e)+'</span><span class="background-badge">'+esc(e.id)+' · '+esc(e.type)+(e.background?' · 背景实拍':'')+'</span></div><h2>'+esc(e.name)+'</h2><div class="detail-en">'+esc(e.en)+'</div><div class="detail-actions"><button id="detailSave" class="detail-save"></button></div><div class="detail-section"><h3>训练部位</h3><div class="muscle-tags">'+e.areas.map(x=>tag(x,x==='待确认'?'pending':'')).join('')+'</div></div><div class="detail-section"><h3>肌群与动作</h3><div class="detail-block"><div><span>主要肌群</span><strong>'+esc(e.primary)+'</strong></div><div><span>辅助肌群</span>'+esc(e.secondary)+'</div><div><span>动作模式</span>'+esc(e.pattern)+'</div></div><div class="move-list" style="margin-top:12px">'+e.moves.map(m=>tag(m)).join('')+'</div></div>'+(e.confidence==='待确认'?'<div class="detail-warning">暂定识别：确认铭牌或器械轨迹前，不作为已确认器械编入训练计划。</div>':'')+'<div class="detail-section"><h3>识别依据</h3><p>'+esc(e.source)+'</p></div><div class="detail-section"><h3>使用提示</h3><p>'+esc(e.cue)+'</p></div><div class="detail-section"><h3>我的备注</h3><textarea id="noteInput" placeholder="记录座椅位置、档位、实际铭牌名称等…">'+esc(notes[e.id]||'')+'</textarea><div class="note-row"><button class="note-save" id="noteSave">保存备注</button><span>仅保存在当前浏览器</span></div></div>';
+ $('#detailImage').src=imagePath(e);$('#detailImage').alt=e.name+'实拍主图';$('#photoNumber').textContent='实拍主图';refreshDetailSave();$('#detail').showModal();
+ $('#detailSave').onclick=()=>toggleFav(e.id);$('#noteSave').onclick=()=>{notes[e.id]=$('#noteInput').value.trim();if(writeLocal('gym-catalog-notes-v1',notes))toast('备注已保存');else toast('浏览器无法保存备注');render()};
+}
+function reset(){view='all';area='';$('#query').value='';$('#type').value='';render()}
+function csvQuote(v){return '"'+String(v??'').replace(/"/g,'""')+'"'}
+function exportData(kind){
+ let records=kind==='selected'?items.filter(isFav):items;
+ if(kind==='selected'&&!records.length){toast('请先收藏器械');return}
+ let data, ext, mime;
+ if(kind==='json'){data=JSON.stringify({source:'2026-12-28 高清补拍主图',count:records.length,equipment:records.map(e=>({...e,favorite:isFav(e),note:notes[e.id]||''}))},null,2);ext='json';mime='application/json'}
+ else{const rows=[['器械编号','器械名称','英文名','类型','训练部位','主要肌群','辅助肌群','动作模式','可选动作','识别状态','主图','识别依据','使用提示','收藏','备注'],...records.map(e=>[e.id,e.name,e.en,e.type,e.areas.join(' / '),e.primary,e.secondary,e.pattern,e.moves.join(' / '),e.confidence,e.image,e.source,e.cue,isFav(e)?'是':'否',notes[e.id]||''])];data='\uFEFF'+rows.map(row=>row.map(csvQuote).join(',')).join('\r\n');ext='csv';mime='text/csv;charset=utf-8'}
+ const url=URL.createObjectURL(new Blob([data],{type:mime}));const a=document.createElement('a');a.href=url;a.download=(kind==='selected'?'我的收藏器械':'健身房器械库')+'.'+ext;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('已准备导出 '+records.length+' 条记录');
+}
+$('#cards').addEventListener('click',e=>{let fav=e.target.closest('[data-fav]');let opener=e.target.closest('[data-open]');if(fav)toggleFav(fav.dataset.fav);else if(opener)openDetail(opener.dataset.open)});
+$('#views').addEventListener('click',e=>{let b=e.target.closest('[data-view]');if(b)setView(b.dataset.view)});
+$('#areas').addEventListener('click',e=>{let b=e.target.closest('[data-area]');if(b){area=area===b.dataset.area?'':b.dataset.area;render()}});
+$('#query').addEventListener('input',render);$('#type').addEventListener('change',render);
+$('#clearSearch').onclick=()=>{$('#query').value='';render();$('#query').focus()};
+$('#activeFilters').addEventListener('click',e=>{let b=e.target.closest('[data-clear]');if(!b)return;let k=b.dataset.clear;if(k==='area')area='';else if(k==='type')$('#type').value='';else $('#query').value='';render()});
+$('#pendingStat').onclick=()=>{setView('pending');$('#catalogTitle').scrollIntoView({behavior:'smooth',block:'start'})};
+$('#gridMode').onclick=()=>{mode='grid';render()};$('#listMode').onclick=()=>{mode='list';render()};$('#reset').onclick=reset;
+$('#closeDetail').onclick=()=>$('#detail').close();$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});$('#detail').addEventListener('close',()=>{current=null});
+function closeMenu(){$('#exportMenu').hidden=true;$('#exportBtn').setAttribute('aria-expanded','false')}
+$('#exportBtn').onclick=e=>{e.stopPropagation();$('#exportMenu').hidden=!$('#exportMenu').hidden;$('#exportBtn').setAttribute('aria-expanded',!$('#exportMenu').hidden)};
+$('#exportMenu').addEventListener('click',e=>{let b=e.target.closest('[data-export]');if(b){exportData(b.dataset.export);closeMenu()}});document.addEventListener('click',e=>{if(!e.target.closest('.header-tools'))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+
+const PLAN_PROGRESS_KEY='gym-training-progress-v1';
+const PLAN_VERSION_KEY='gym-plan-version-v1';
+const PLAN_VIEW_KEY='gym-active-view-v1';
+let planVersion='four',planDay='four-upper-a',planProgress=null;
+const planCheckSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.3 4.3L19 7"/></svg>';
+function planWeekStart(date){const d=new Date(date);d.setHours(0,0,0,0);const offset=(d.getDay()+6)%7;d.setDate(d.getDate()-offset);return d}
+function planWeekKey(date){const d=planWeekStart(date);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function planWeekLabel(date){const d=planWeekStart(date);return (d.getMonth()+1)+'月'+d.getDate()+'日'}
+function currentPlan(){const plan=window.TRAINING_PLAN;return plan.versions[planVersion]||plan.versions.four}
+function currentPlanDay(){const version=currentPlan();return version.days.find(d=>d.id===planDay)||version.days[0]}
+function planState(dayId){
+ if(!planProgress.days[dayId])planProgress.days[dayId]={done:false,checks:{}};
+ const state=planProgress.days[dayId];
+ if(typeof state.done!=='boolean')state.done=false;
+ if(!state.checks||typeof state.checks!=='object')state.checks={};
+ return state;
+}
+function savePlanProgress(){if(!writeLocal(PLAN_PROGRESS_KEY,planProgress))toast('当前浏览器无法保存训练进度')}
+function planExerciseHtml(day,ex){
+ const checked=!!planState(day.id).checks[ex.id];
+ const meta=[esc(ex.sets)+' 组 × '+esc(ex.reps)];
+ if(ex.rpe)meta.push('RPE '+esc(ex.rpe));
+ if(ex.rest)meta.push('休 '+esc(ex.rest));
+ const eq=ex.eq?'<button type="button" class="plan-eq" data-open="'+esc(ex.eq)+'" aria-label="查看器械详情：'+esc(ex.eqName)+' '+esc(ex.eq)+'"><span>'+esc(ex.eqName)+'</span><span>'+esc(ex.eq)+'</span></button>':'';
+ return '<li class="plan-exercise"><div class="plan-exercise-main"><div class="plan-exercise-title">'+esc(ex.name)+'</div><div class="plan-exercise-meta">'+meta.join(' · ')+'</div><div class="plan-exercise-note">'+esc(ex.note)+'</div>'+(ex.alt?'<div class="plan-exercise-alt">替代：'+esc(ex.alt)+'</div>':'')+eq+'</div><button type="button" class="plan-check" data-plan-check="'+esc(ex.id)+'" aria-pressed="'+checked+'" aria-label="'+(checked?'取消 ':'标记 ')+esc(ex.name)+' 完成">'+planCheckSvg+'</button></li>';
+}
+function planSessionHtml(day){
+ const state=planState(day.id);
+ const plan=window.TRAINING_PLAN;
+ const totalSets=day.exercises.reduce((n,ex)=>n+(parseInt(ex.sets,10)||0),0);
+ const warmup='<details class="plan-details"><summary><span>热身</span><span class="plan-details-summary-meta">8–10 分钟</span></summary><ul>'+plan.warmup.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></details>';
+ const cooldown='<details class="plan-details"><summary><span>放松</span><span class="plan-details-summary-meta">3–5 分钟</span></summary><ul>'+plan.cooldown.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></details>';
+ return '<div class="plan-session"><div class="plan-session-head"><div><div class="plan-eyebrow">本次训练</div><h2>'+esc(day.title)+'</h2><p>'+esc(day.focus)+' · '+esc(day.duration)+'</p></div><div class="plan-session-stats"><span><strong>'+day.exercises.length+'</strong> 个动作</span><span><strong>'+totalSets+'</strong> 组</span></div></div>'+warmup+'<ul class="plan-exercises">'+day.exercises.map(ex=>planExerciseHtml(day,ex)).join('')+'</ul><div class="plan-cardio"><strong>有氧</strong>'+esc(day.cardio)+'</div>'+cooldown+'<button type="button" class="plan-complete" id="planComplete" aria-pressed="'+state.done+'">'+(state.done?'已完成 · 点击撤销':'完成本次训练')+'</button></div>';
+}
+function renderPlan(){
+ const plan=window.TRAINING_PLAN;if(!plan||!plan.versions)return;
+ const version=currentPlan();
+ if(!version.days.some(d=>d.id===planDay))planDay=version.days[0].id;
+ const day=currentPlanDay();
+ document.querySelectorAll('[data-plan-version]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.planVersion===planVersion)));
+ $('#planDaysMeta').textContent=version.label;
+ $('#planSchedule').textContent=version.schedule;
+ if($('#planCardioTarget'))$('#planCardioTarget').textContent=version.cardioTarget||'';
+ $('#planWeekRange').textContent='本周从 '+planWeekLabel(new Date())+' 开始';
+ const done=version.days.filter(d=>planState(d.id).done).length;
+ const total=version.days.length;
+ const pct=total?Math.round(done/total*100):0;
+ const ring=$('#planRing');
+ ring.style.setProperty('--p',pct);
+ ring.setAttribute('aria-label','本周完成 '+done+' 次，共 '+total+' 次');
+ $('#planRingText').textContent=done+'/'+total;
+ const daysEl=$('#planDays');
+ daysEl.classList.toggle('three',planVersion==='three');
+ daysEl.innerHTML=version.days.map(d=>{const completed=planState(d.id).done;const selected=d.id===day.id;return '<button type="button" class="plan-day" data-plan-day="'+esc(d.id)+'" aria-pressed="'+selected+'" aria-label="'+esc(d.name)+'，'+esc(d.focus)+'，'+(completed?'已完成':'未完成')+'"><span class="plan-day-name">'+esc(d.name)+'</span><span class="plan-day-focus">'+esc(d.focus)+'</span>'+(completed?'<span class="plan-day-done" aria-hidden="true">✓</span>':'')+'</button>'}).join('');
+ $('#planSession').innerHTML=planSessionHtml(day);
+}
+function setPlanVersion(v){const plan=window.TRAINING_PLAN;if(!plan.versions[v])return;planVersion=v;planDay=plan.versions[v].days[0].id;writeLocal(PLAN_VERSION_KEY,v);renderPlan()}
+function setPlanDay(id){const version=currentPlan();if(!version.days.some(d=>d.id===id))return;planDay=id;renderPlan();const b=document.querySelector('[data-plan-day="'+id+'"]');if(b)b.focus({preventScroll:true})}
+function togglePlanExercise(id,btn){
+ const day=currentPlanDay();const ex=day.exercises.find(x=>x.id===id);if(!ex)return;
+ const state=planState(day.id);state.checks[id]=!state.checks[id];savePlanProgress();
+ const on=!!state.checks[id];btn.setAttribute('aria-pressed',String(on));btn.setAttribute('aria-label',(on?'取消 ':'标记 ')+ex.name+' 完成');
+}
+function togglePlanComplete(){
+ const day=currentPlanDay();const state=planState(day.id);state.done=!state.done;savePlanProgress();
+ toast(state.done?'已记录本次训练':'已撤销本次训练记录');
+ renderPlan();
+ const b=$('#planComplete');if(b)b.focus({preventScroll:true});
+}
+function setAppView(appView){
+ if(!['plan','catalog','weight'].includes(appView))appView='plan';
+ document.body.dataset.view=appView;
+ $('#planView').hidden=appView!=='plan';
+ $('#catalogView').hidden=appView!=='catalog';
+ if($('#weightView'))$('#weightView').hidden=appView!=='weight';
+ document.querySelectorAll('[data-app-view]').forEach(btn=>{const on=btn.dataset.appView===appView;if(btn.classList.contains('app-tab')){if(on)btn.setAttribute('aria-current','page');else btn.removeAttribute('aria-current')}else btn.setAttribute('aria-pressed',String(on))});
+ writeLocal(PLAN_VIEW_KEY,appView);
+ if(typeof closeMenu==='function')closeMenu();
+ window.scrollTo(0,0);
+ if(appView==='plan')renderPlan();
+ if(appView==='weight')renderWeight();
+}
+
+const WEIGHT_KEY='gym-weight-log-v1';
+const HEIGHT_M=1.73;
+let weightLog=[];
+function todayISO(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function parseDateStr(v){const [y,m,d]=String(v).split('-').map(Number);return new Date(y,(m||1)-1,d||1)}
+function dateShort(v){const d=parseDateStr(v);return (d.getMonth()+1)+'/'+d.getDate()}
+function dateShortDate(d){return (d.getMonth()+1)+'/'+d.getDate()}
+function dateLong(v){const d=parseDateStr(v);return d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'}
+function latestWeight(){return weightLog.length?weightLog[weightLog.length-1]:null}
+function saveWeightLog(){if(!writeLocal(WEIGHT_KEY,weightLog))toast('当前浏览器无法保存体重记录')}
+function loadWeightLog(){
+ const stored=readLocal(WEIGHT_KEY,null);
+ if(Array.isArray(stored)){
+  const byDate=new Map();
+  for(const row of stored){if(!row||!row.date)continue;const w=Number(row.weight);if(!Number.isFinite(w)||w<40||w>300)continue;byDate.set(String(row.date),{date:String(row.date),weight:w})}
+  weightLog=[...byDate.values()].sort((a,b)=>a.date.localeCompare(b.date));
+ }else{
+  weightLog=[{date:todayISO(),weight:106}];
+  saveWeightLog();
+ }
+}
+function syncPlanWeight(){
+ const latest=latestWeight();
+ const el=$('#planWeight');if(el)el.textContent=latest?latest.weight.toFixed(1):'—';
+}
+function renderWeightEntries(){
+ const sorted=[...weightLog].sort((a,b)=>b.date.localeCompare(a.date));
+ const el=$('#weightEntries');if(!el)return;
+ el.innerHTML=sorted.length?sorted.map(row=>'<div class="weight-entry"><span class="entry-date">'+dateLong(row.date)+'</span><strong>'+row.weight.toFixed(1)+' kg</strong><button type="button" data-weight-delete="'+esc(row.date)+'" aria-label="删除 '+esc(dateLong(row.date))+' 的体重记录">删除</button></div>').join(''):'<div class="weight-log-empty">还没有体重记录</div>';
+}
+function renderWeightChart(){
+ const chart=$('#weightChart');if(!chart)return;
+ if(!weightLog.length){chart.innerHTML='<div class="weight-empty">还没有体重记录</div>';chart.setAttribute('aria-label','暂无体重数据');$('#weightHint').textContent='';return}
+ const W=640,H=260,L=44,R=16,T=18,B=34,PW=W-L-R,PH=H-T-B;
+ const entries=weightLog;
+ const weights=entries.map(e=>e.weight);
+ let lo=Math.min(...weights),hi=Math.max(...weights);
+ if(hi-lo<1){const mid=(hi+lo)/2;lo=mid-.8;hi=mid+.8}else{const pad=(hi-lo)*.2;lo-=pad;hi+=pad}
+ const times=entries.map(e=>parseDateStr(e.date).getTime());
+ const t0=Math.min(...times),t1=Math.max(...times),one=entries.length===1||t0===t1;
+ const xFor=t=>one?L+PW/2:L+((t-t0)/(t1-t0))*PW;
+ const yFor=w=>T+PH-((w-lo)/(hi-lo))*PH;
+ const pts=entries.map((e,i)=>({x:xFor(times[i]),y:yFor(e.weight),e}));
+ let grid='';
+ for(let i=0;i<4;i++){const gy=T+PH*i/3;const val=hi-(hi-lo)*i/3;grid+='<line x1="'+L+'" y1="'+gy+'" x2="'+(L+PW)+'" y2="'+gy+'" stroke="#e5e5ea" stroke-width="1"/><text x="'+(L-8)+'" y="'+(gy+4)+'" text-anchor="end" fill="#8e8e93" font-size="11">'+val.toFixed(1)+'</text>'}
+ let xlabels='';
+ if(one){xlabels='<text x="'+(L+PW/2)+'" y="'+(H-10)+'" text-anchor="middle" fill="#8e8e93" font-size="11">'+dateShort(entries[0].date)+'</text>'}
+ else{
+  xlabels='<text x="'+L+'" y="'+(H-10)+'" text-anchor="middle" fill="#8e8e93" font-size="11">'+dateShort(entries[0].date)+'</text><text x="'+(L+PW)+'" y="'+(H-10)+'" text-anchor="middle" fill="#8e8e93" font-size="11">'+dateShort(entries[entries.length-1].date)+'</text>';
+  if(entries.length>2)xlabels+='<text x="'+(L+PW/2)+'" y="'+(H-10)+'" text-anchor="middle" fill="#8e8e93" font-size="11">'+dateShortDate(new Date((t0+t1)/2))+'</text>';
+ }
+ let line='',area='';
+ if(pts.length>=2){
+  line='M'+pts[0].x+' '+pts[0].y;
+  for(let i=0;i<pts.length-1;i++){
+   const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;
+   const c1x=p1.x+(p2.x-p0.x)/6,c1y=p1.y+(p2.y-p0.y)/6;
+   const c2x=p2.x-(p3.x-p1.x)/6,c2y=p2.y-(p3.y-p1.y)/6;
+   line+=' C'+c1x+' '+c1y+', '+c2x+' '+c2y+', '+p2.x+' '+p2.y;
+  }
+  area=line+' L'+pts[pts.length-1].x+' '+(T+PH)+' L'+pts[0].x+' '+(T+PH)+' Z';
+ }
+ const dots=pts.map((p,i)=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="'+(i===pts.length-1?5:3.8)+'" fill="'+(i===pts.length-1?'#1f7a3d':'#fff')+'" stroke="'+(i===pts.length-1?'#fff':'#1f7a3d')+'" stroke-width="2"><title>'+dateLong(p.e.date)+' · '+p.e.weight.toFixed(1)+' kg</title></circle>').join('');
+ const svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="体重变化曲线"><defs><linearGradient id="weightArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34c759" stop-opacity=".25"/><stop offset="1" stop-color="#34c759" stop-opacity="0"/></linearGradient></defs>'+grid+(area?'<path d="'+area+'" fill="url(#weightArea)"/>':'')+(line?'<path d="'+line+'" fill="none" stroke="#1f7a3d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>':'')+dots+xlabels+'</svg>';
+ chart.innerHTML=svg;
+ chart.setAttribute('aria-label','体重变化曲线，共 '+entries.length+' 条记录，当前 '+entries[entries.length-1].weight.toFixed(1)+' 公斤');
+ $('#weightHint').textContent=entries.length===1?'再记录一次就能看到趋势。':'';
+}
+function renderWeight(){
+ const latest=latestWeight(),first=weightLog[0]||null;
+ const current=latest?latest.weight:null;
+ const change=latest&&first?latest.weight-first.weight:null;
+ const $cur=$('#weightCurrent'),$chg=$('#weightChange'),$bmi=$('#weightBmi');
+ if($cur)$cur.textContent=current!=null?current.toFixed(1):'—';
+ if($chg){$chg.textContent=change!=null?(change>0?'+':'')+change.toFixed(1):'—';if(change!=null)$chg.style.color=change<0?'var(--accent)':change>0?'var(--amber)':'var(--ink)'}
+ if($bmi)$bmi.textContent=current!=null?(current/(HEIGHT_M*HEIGHT_M)).toFixed(1):'—';
+ $('#weightCount').textContent=weightLog.length+' 条';
+ $('#weightRange').textContent=weightLog.length?(weightLog.length===1?dateLong(weightLog[0].date):dateLong(weightLog[0].date)+' – '+dateLong(weightLog[weightLog.length-1].date)):'尚无记录';
+ const dateInput=$('#weightDate');if(dateInput)dateInput.max=todayISO();
+ renderWeightChart();renderWeightEntries();syncPlanWeight();
+}
+function initWeight(){
+ loadWeightLog();
+ const form=$('#weightForm'),dateInput=$('#weightDate'),valueInput=$('#weightValue');
+ if(dateInput){dateInput.max=todayISO();dateInput.value=todayISO()}
+ const latest=latestWeight();if(valueInput&&latest)valueInput.value=latest.weight.toFixed(1);
+ renderWeight();
+ if(form)form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const date=dateInput?dateInput.value:'',weight=Number(valueInput?valueInput.value:'');
+  if(!date||!Number.isFinite(weight)||weight<40||weight>300){toast('请输入有效的日期和体重');return}
+  if(date>todayISO()){toast('体重日期不能晚于今天');return}
+  const existing=weightLog.find(x=>x.date===date);
+  if(existing)existing.weight=weight;else weightLog.push({date,weight});
+  weightLog.sort((a,b)=>a.date.localeCompare(b.date));
+  saveWeightLog();
+  if(dateInput)dateInput.value=todayISO();
+  if(valueInput)valueInput.value=weight.toFixed(1);
+  renderWeight();
+  toast(existing?'已更新体重记录':'已记录体重');
+ });
+ const view=$('#weightView');
+ if(view)view.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-weight-delete]');if(!btn)return;
+  const date=btn.dataset.weightDelete;
+  weightLog=weightLog.filter(x=>x.date!==date);
+  saveWeightLog();
+  renderWeight();
+  const latest=latestWeight();if(valueInput)valueInput.value=latest?latest.weight.toFixed(1):'';
+  toast('已删除体重记录');
+ });
+}
+
+function initPlan(){
+ const plan=window.TRAINING_PLAN;if(!plan||!plan.versions)return;
+ planVersion=readLocal(PLAN_VERSION_KEY,'four');if(!plan.versions[planVersion])planVersion='four';
+ const weekKey=planWeekKey(new Date());
+ planProgress=readLocal(PLAN_PROGRESS_KEY,null);
+ if(!planProgress||planProgress.week!==weekKey||typeof planProgress.days!=='object'||planProgress.days===null)planProgress={week:weekKey,days:{}};
+ planDay=plan.versions[planVersion].days[0].id;
+ renderPlan();
+ document.addEventListener('click',e=>{const mode=e.target.closest('[data-app-view]');if(mode)setAppView(mode.dataset.appView)});
+ $('#planView').addEventListener('click',e=>{
+  const versionBtn=e.target.closest('[data-plan-version]');if(versionBtn){setPlanVersion(versionBtn.dataset.planVersion);return}
+  const dayBtn=e.target.closest('[data-plan-day]');if(dayBtn){setPlanDay(dayBtn.dataset.planDay);return}
+  const checkBtn=e.target.closest('[data-plan-check]');if(checkBtn){togglePlanExercise(checkBtn.dataset.planCheck,checkBtn);return}
+  const completeBtn=e.target.closest('#planComplete');if(completeBtn){togglePlanComplete();return}
+  const opener=e.target.closest('[data-open]');if(opener)openDetail(opener.dataset.open);
+ });
+ setAppView(readLocal(PLAN_VIEW_KEY,'plan'));
+}
+
+items=window.OFFLINE_ITEMS||[];render();
+initWeight();
+initPlan();
+</script>
+</body>
+</html>
